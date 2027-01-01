@@ -172,9 +172,9 @@ If you notice a notable company in GitHub with something interesting in their pu
 | [Upcloud Ltd](https://github.com/UpCloudLtd) | Go, Java, JavaScript, PHP, Python |
 | [Veikkaus](https://github.com/Veikkaus) | OCaml, Python, Scala |
 | [Vincit](https://github.com/Vincit) | C, C++. CargoCSS, Clojure, CSS, Dockerfile, HTML, Java, JavaScript, Makefile, Objective-C, PHP, Python, Shell |
-| [Vodafone](https://github.com/Vodafone) | Java, Go |
+| [Vodafone](https://github.com/Vodafone) | Go, HTML, Java, Python, TypeScript |
 | [Wix.com](https://github.com/wix) | JavaScript, Scala, Java, Ruby, Objective-C, TypeScript, Shell, Python, PHP, C, C#, CSS, HTML |
 | [World Wide Web Consortium](https://github.com/w3c) | C, C++, CSS, HTML, Java, JavaScript, Makefile, Perl, PHP, PostScript, Python, Ruby, Scala, Shell, XSLT |
-| [Xiaomi](https://github.com/Xiaomi) | Java, Python, Go, C++, JavaScript |
+| [Xiaomi](https://github.com/Xiaomi) | C, C++, Go, Java, JavaScript, Objective-C, PHP, Python, Rust, Scala, Thrift, TypeScript |
 | [Yleisradio Oy](https://github.com/Yleisradio) | Ruby, JavaScript, Clojure, Puppet, Java, XSLT, Ansible, Shell, HTML, Makefile, PHP |
 | [Zalando SE](https://github.com/zalando) | Python, Java, Scala, Clojure, JavaScript, Shell, Go, C, C++, Swift, Elm, TypeScript, PLpgSQL, Ceylon, HTML, CSS |
