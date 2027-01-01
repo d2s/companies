@@ -128,6 +128,7 @@ If you notice a notable company in GitHub with something interesting in their pu
 | [N26 GmbH / N26 Inc.](https://github.com/n26) | Java, JavaScript, Swift |
 | [NASA](https://github.com/nasa) | Python, C, C++, JavaScript, Jupyter Notebook |
 | [National Cyber Security Centre - Finland (NCSC-FI)](https://github.com/ncsc-fi) | PowerShell |
+| [National Institute of Standards and Technology (NIST)](https://github.com/usnistgov) | Batchfile, Bru, C, C#, C++, Clojure, CMake, Common Lisp, CSS, Cuda, Dockerfile, Fortran, G-code, GLSL, Go, Go Template, Groovy, HTML, Java, JavaScript, Julia, Jupyter Notebook, LabVIEW, Makefile, Mathematica, MATLAB, nesC, Nix, Objective-C, OpenEdge ABL, Perl, PHP, PostScript, Python, R, Rich Text Format, Roff, Ruby, Rust, Scala, SCSS, Shell, Tcl, TeX, TSQL, TypeScript, Verilog, Visual Basic, Visual Basic .NET, Vue, Web Ontology Language, Wolfram Language, XSLT, YAML |
 | [NearForm](https://github.com/nearform) | C, CSS, Dockerfile, Go, HCL, HTML, JavaScript, Makefile, PLpgSQL, Python, Shell, Smarty, TypeScript |
 | [Netflix, Inc.](https://github.com/Netflix) | Java, Go, JavaScript, C, C++, Scala, Groovy, Clojure, Ruby, Python, C#, NGINX, Docker, Shell, HTML |
 | [NETGEAR](https://github.com/Netgear) | C, Lua, Shell, C++, Makefile |
