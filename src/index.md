@@ -146,13 +146,13 @@ If you notice a notable company in GitHub with something interesting in their pu
 | [OpenNews](https://github.com/opennews) | HTML, JavaScript, Python, Ruby |
 | [Opera](https://github.com/operasoftware) | JavaScript, Python, Perl, Java, Go |
 | [Opetushallitus - Finnish National Agency for Education](https://github.com/opetushallitus) | Clojure, CSS, Dockerfile, HTML, Java, JavaScript, PHP, Python, Scala, Shell, TypeScript, Vue |
-| [Orange](https://github.com/Orange-OpenSource) | JavaScript, Java, Python, C, C++ |
+| [Orange](https://github.com/Orange-OpenSource) | Arduino, ASL, BitBake, Bru, C, C#, C++, Common Lisp, Coq, CSS, Cuda, Dart, Dockerfile, Elm, Fortran, Go, Groovy, HTML, Java, JavaScript, Jinja, Jupyter Notebook, Kotlin, Lua, Makefile, Nunjucks, Objective-C, PHP, Puppet, Python, R, Rich Text Format, Ruby, Rust, Scala, SCSS, Shell, Smarty, Swift, TypeScript, Vue |
 | [PagerDuty](https://github.com/PagerDuty) | C, CoffeeScript, CSS, Elixir, Go, Groovy, HCL, HTML, Java, JavaScript, Lua, Makefile, Objective-C, Perl, PHP, PowerShell, Python, Ruby, Scala, Shell, Swift |
 | [Palantir Technologies](https://github.com/palantir) | Java, JavaScript, Groovy, TypeScript, Go, Scala, Shell, CoffeeScript, Python, Ruby |
-| [Pixar Animation Studios](https://github.com/PixarAnimationStudios) | Ruby, C++, Python |
+| [Pixar Animation Studios](https://github.com/PixarAnimationStudios) | C++, Python, Ruby |
 | [Prisma](https://github.com/prisma) | CSS, Go, Java, JavaScript, Python, Ruby, Scala, TypeScript |
 | [Reaktor](https://github.com/reaktor) | C, C++, Clojure, CSS, HCL, HTML, Java, JavaScript, Jupyter Notebook, PureBasic, Python, R, Ruby, Scala, Shell, Swift, TypeScript |
-| [Remedy Entertainment](https://github.com/Remedy-Entertainment) | C++, D, Python |
+| [Remedy Entertainment](https://github.com/Remedy-Entertainment) | C++, CSS, D, Python |
 | [Ruuvi Innovations Ltd](https://github.com/ruuvi) | C, Clojure, CSS, HTML, Java, JavaScript, KiCad Layout, Python, Swift |
 | [Samsung Electronics Co.,Ltd.](https://github.com/Samsung) | C++, JavaScript, C, Python, Java, HTML, CSS, R |
 | [Semmle Inc.](https://github.com/Semmle) | C, Dockerfile, Java, JavaScript, Python |
