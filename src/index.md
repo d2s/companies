@@ -176,5 +176,5 @@ If you notice a notable company in GitHub with something interesting in their pu
 | [Wix.com](https://github.com/wix) | JavaScript, Scala, Java, Ruby, Objective-C, TypeScript, Shell, Python, PHP, C, C#, CSS, HTML |
 | [World Wide Web Consortium](https://github.com/w3c) | C, C++, CSS, HTML, Java, JavaScript, Makefile, Perl, PHP, PostScript, Python, Ruby, Scala, Shell, XSLT |
 | [Xiaomi](https://github.com/Xiaomi) | C, C++, Go, Java, JavaScript, Objective-C, PHP, Python, Rust, Scala, Thrift, TypeScript |
-| [Yleisradio Oy](https://github.com/Yleisradio) | Ruby, JavaScript, Clojure, Puppet, Java, XSLT, Ansible, Shell, HTML, Makefile, PHP |
+| [Yleisradio Oy](https://github.com/Yleisradio) | Clojure, Go, HTML, Java, JavaScript, Jinja, Makefile, Objective-C, PHP, Puppet, Python, Ruby, Scala, Shell, TypeScript, XSLT |
 | [Zalando SE](https://github.com/zalando) | Python, Java, Scala, Clojure, JavaScript, Shell, Go, C, C++, Swift, Elm, TypeScript, PLpgSQL, Ceylon, HTML, CSS |
